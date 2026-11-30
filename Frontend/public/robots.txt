@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.estudiomaceira.com.ar/sitemap.xml
